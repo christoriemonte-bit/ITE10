@@ -1,0 +1,36 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;font-size:18px;line-height:1.5;color:#111;background:#fff}
+a{color:#1d4ed8}
+a:focus-visible{outline:3px solid #b45309;outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:1}
+
+.navbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:12px 20px;background:#eef6f7}
+.logo{font:bold 30px serif}
+.logo a{color:#1d4ed8;text-decoration:none}
+.navbar ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none}
+.navbar li a{display:inline-block;padding:10px 0;color:#000;font-weight:bold;text-decoration:none}
+.navbar li a:hover{color:#1d4ed8;text-decoration:underline}
+
+section,.main{padding:40px 20px;border-bottom:2px solid #96b2b4;background-color:#fff;background-position:center;background-size:cover}
+.main{min-height:70vh;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:22px}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.2;margin-bottom:12px}
+h2,section>p,.intro{margin-bottom:16px}
+
+.main{background-image:linear-gradient(#ffffffb3,#ffffffb3),url(1.jpg)}
+.about{background-image:linear-gradient(#ffffff80,#ffffff80),url(2.jpg)}
+.services{background-image:linear-gradient(#ffffff80,#ffffff80),url(3.jpg)}
+.contact{background-image:linear-gradient(#ffffff80,#ffffff80),url(4.jpg)}
+.stores{background-image:linear-gradient(#ffffff80,#ffffff80),url(5.jpg)}
+.animal-bite-center{background-image:linear-gradient(#ffffff80,#ffffff80),url(6.jpg)}
+.animal-shelter{background-image:linear-gradient(#ffffff80,#ffffff80),url(7.jpg)}
+.grooming{background-image:linear-gradient(#ffffff80,#ffffff80),url(8.jpg)}
+
+/* One column on mobile, two on tablet, three on desktop */
+.cards{display:grid;grid-template-columns:1fr;gap:20px;list-style:none}
+.card{display:flex;flex-direction:column;gap:8px;padding:20px;background:#fff;border:2px solid #000;border-radius:12px;overflow-wrap:anywhere}
+.card .visit{margin-top:auto;padding-top:12px}
+@media (min-width:768px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1280px){.cards.three{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
